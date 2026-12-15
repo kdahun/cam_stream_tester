@@ -1,0 +1,3 @@
+# Camera stream tester (Python 3.12). Setup commands are in README.md.
+pillow>=10.0
+opencv-python>=4.9
